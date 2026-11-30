@@ -1,6 +1,6 @@
 # Nedeljni SEO audit — Cvećara Lotos Ruma
 
-Domen: https://cvecararuma.rs  |  Datum: 2026-11-23
+Domen: https://cvecararuma.rs  |  Datum: 2026-11-30
 
 ## Obuhvat
 
@@ -82,13 +82,13 @@ Domen: https://cvecararuma.rs  |  Datum: 2026-11-23
 - **P1** — https://cvecararuma.rs/: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/cvecara-indjija: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/cvecara-nova-pazova: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- **P1** — https://cvecararuma.rs/cvecara-ruma: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/cvecara-sabac: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/cvecara-sremska-mitrovica: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/cvecara-stara-pazova: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/dostava-cveca-u-sremu: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/kategorije/buketi: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecararuma.rs/o-nama: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- **P1** — https://cvecararuma.rs/proizvodi: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P2** — https://cvecararuma.rs/cvecara-beograd: ssr_h1_placeholder
 - **P2** — https://cvecararuma.rs/cvecara-indjija: ssr_h1_placeholder
 - **P2** — https://cvecararuma.rs/cvecara-irig: ssr_h1_placeholder
