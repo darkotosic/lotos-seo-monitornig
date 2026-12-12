@@ -1,6 +1,6 @@
 # SEO izveštaj — Cvećara Lotos Ruma
 
-Generisano: 2026-12-12T00:32:18+01:00  |  Domen: https://cvecararuma.rs
+Generisano: 2026-12-12T23:12:39+01:00  |  Domen: https://cvecararuma.rs
 
 ## Google Search Console — Web pretraga
 Period: 2026-11-12 do 2026-12-09 (finalizovani podaci)
