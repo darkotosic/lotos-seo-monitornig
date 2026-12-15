@@ -1,6 +1,6 @@
 # Nedeljni SEO audit — Cvećara Inđija — Lotos
 
-Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-07
+Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-15
 
 ## Obuhvat
 
@@ -61,8 +61,8 @@ Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-07
 | P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/proizvodi/aranzman-poslednji-pozdrav |
 | P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/proizvodi/poslovni-buket-prestige |
 | P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/proizvodi/buket-hvala-za-saradnju |
-| P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/kategorije/cvece-za-vencanje |
 | P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/kategorije/pokloni-uz-cvece |
+| P2 | ssr_h1_placeholder | https://cvecaraindjija.rs/kategorije/poslovni-pokloni |
 
 ## Unutrašnji linkovi
 
@@ -77,7 +77,11 @@ Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-07
 
 ## Predlog ručnih SEO zadataka
 
+- **P1** — cvecara indjija: Visoka pozicija uz nizak CTR: proveriti stvarni SERP, naslov i snippet
+- **P1** — https://cvecaraindjija.rs/dostava: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- **P1** — https://cvecaraindjija.rs/kategorije/ruze: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/kontakt: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- **P1** — https://cvecaraindjija.rs/o-nama: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/proizvodi: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/kategorije/buketi: wrong_delivery_city
 - **P1** — https://cvecaraindjija.rs/kategorije/cvece-za-godisnjicu: wrong_delivery_city
@@ -88,10 +92,6 @@ Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-07
 - **P1** — https://cvecaraindjija.rs/kategorije/ruze: wrong_delivery_city
 - **P1** — https://cvecaraindjija.rs/kategorije/saucesce: wrong_delivery_city
 - **P1** — https://cvecaraindjija.rs/prilike/dan-zaljubljenih: wrong_delivery_city
-- **P1** — https://cvecaraindjija.rs/prilike/godisnjica: wrong_delivery_city
-- **P1** — https://cvecaraindjija.rs/prilike/izvinjenje: wrong_delivery_city
-- **P1** — https://cvecaraindjija.rs/prilike/osmi-mart: wrong_delivery_city
-- **P1** — https://cvecaraindjija.rs/prilike/rodjendan: wrong_delivery_city
 
 ## Tehnička upozorenja
 
