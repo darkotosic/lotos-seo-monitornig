@@ -1,0 +1,2301 @@
+{
+  "alerts": [],
+  "base_url": "https://cvecararuma.rs",
+  "checks": {
+    "pages": [
+      {
+        "canonical": "https://cvecararuma.rs",
+        "content_type": "text/html; charset=utf-8",
+        "description": "Cvećara Lotos Ruma za bukete, ruže, aranžmane i dostavu cveća u Rumi i Sremu. Narudžbina, termin i plaćanje potvrđuju se telefonom.",
+        "h1": "Učitavanje...",
+        "h1_count": 2,
+        "images_without_alt": 0,
+        "img_count": 19,
+        "img_lazy_count": 19,
+        "internal_links": [
+          "https://cvecararuma.rs/",
+          "https://cvecararuma.rs/checkout",
+          "https://cvecararuma.rs/cvecara-beograd",
+          "https://cvecararuma.rs/cvecara-indjija",
+          "https://cvecararuma.rs/cvecara-irig",
+          "https://cvecararuma.rs/cvecara-nova-pazova",
+          "https://cvecararuma.rs/cvecara-novi-sad",
+          "https://cvecararuma.rs/cvecara-ruma",
+          "https://cvecararuma.rs/cvecara-sabac",
+          "https://cvecararuma.rs/cvecara-sremska-mitrovica",
+          "https://cvecararuma.rs/cvecara-stara-pazova",
+          "https://cvecararuma.rs/dostava",
+          "https://cvecararuma.rs/dostava-cveca-ruma",
+          "https://cvecararuma.rs/dostava-cveca-u-sremu",
+          "https://cvecararuma.rs/dostava/dostava-cveca-adasevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-asanja",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bacinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-batrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-belegis",
+          "https://cvecararuma.rs/dostava/dostava-cveca-berkasovo",
+          "https://cvecararuma.rs/faq",
+          "https://cvecararuma.rs/kako-do-nas",
+          "https://cvecararuma.rs/kategorije",
+          "https://cvecararuma.rs/kategorije/buketi",
+          "https://cvecararuma.rs/kategorije/cvece-za-godisnjicu",
+          "https://cvecararuma.rs/kategorije/cvece-za-rodjendan",
+          "https://cvecararuma.rs/kategorije/cvece-za-slavu",
+          "https://cvecararuma.rs/kategorije/cvece-za-vencanje",
+          "https://cvecararuma.rs/kategorije/cvetne-kutije",
+          "https://cvecararuma.rs/kategorije/korpe-sa-cvecem",
+          "https://cvecararuma.rs/kategorije/pokloni-uz-cvece",
+          "https://cvecararuma.rs/kategorije/poslovni-pokloni",
+          "https://cvecararuma.rs/kategorije/ruze",
+          "https://cvecararuma.rs/kategorije/saucesce",
+          "https://cvecararuma.rs/kontakt",
+          "https://cvecararuma.rs/pretraga",
+          "https://cvecararuma.rs/prilike",
+          "https://cvecararuma.rs/proizvodi",
+          "https://cvecararuma.rs/proizvodi/aranzman-tihi-pozdrav",
+          "https://cvecararuma.rs/proizvodi/buket-hvala-za-saradnju",
+          "https://cvecararuma.rs/proizvodi/buket-saucesce-beli-mir",
+          "https://cvecararuma.rs/proizvodi/buket-sunce-za-rodjendan",
+          "https://cvecararuma.rs/proizvodi/buket-za-mamu-neznost",
+          "https://cvecararuma.rs/proizvodi/crvene-ruze-ljubav",
+          "https://cvecararuma.rs/proizvodi/elegantna-korpa-neznosti",
+          "https://cvecararuma.rs/proizvodi/godisnjica-classic-red",
+          "https://cvecararuma.rs/proizvodi/godisnjica-pastel-elegance",
+          "https://cvecararuma.rs/proizvodi/kraljevska-crvena-elegancija",
+          "https://cvecararuma.rs/proizvodi/kutija-srce-od-ruza",
+          "https://cvecararuma.rs/proizvodi/pastelna-bajka-buket",
+          "https://cvecararuma.rs/proizvodi/poslovni-buket-prestige",
+          "https://cvecararuma.rs/proizvodi/premium-25-ruza",
+          "https://cvecararuma.rs/proizvodi/premium-kutija-vecna-ljubav",
+          "https://cvecararuma.rs/proizvodi/rodjendanska-kutija-pastel-deluxe",
+          "https://cvecararuma.rs/proizvodi/rodjendanski-box-radost",
+          "https://cvecararuma.rs/proizvodi/romanticna-harmonija-buket",
+          "https://cvecararuma.rs/proizvodi/venac-premium-beli"
+        ],
+        "jsonld_parse_errors": 0,
+        "jsonld_types": [
+          "Answer",
+          "BreadcrumbList",
+          "City",
+          "ContactPoint",
+          "FAQPage",
+          "Florist",
+          "GeoCoordinates",
+          "HowTo",
+          "HowToStep",
+          "ImageObject",
+          "ItemList",
+          "ListItem",
+          "LocalBusiness",
+          "Offer",
+          "Order",
+          "OrderAction",
+          "Organization",
+          "PostalAddress",
+          "Question",
+          "SearchAction",
+          "Service",
+          "SiteNavigationElement",
+          "WebPage",
+          "WebSite"
+        ],
+        "noindex": false,
+        "path": "/",
+        "ssr_h1_placeholder": true,
+        "status": 200,
+        "title": "Cvećara Ruma | Dostava cveća Ruma i Srem",
+        "url": "https://cvecararuma.rs/"
+      },
+      {
+        "canonical": "https://cvecararuma.rs/proizvodi",
+        "content_type": "text/html; charset=utf-8",
+        "description": "Pregled buketa, ruža i aranžmana za dostavu za Ruma.",
+        "h1": "Učitavanje...",
+        "h1_count": 2,
+        "images_without_alt": 0,
+        "img_count": 46,
+        "img_lazy_count": 46,
+        "internal_links": [
+          "https://cvecararuma.rs/",
+          "https://cvecararuma.rs/checkout",
+          "https://cvecararuma.rs/cvecara-beograd",
+          "https://cvecararuma.rs/cvecara-indjija",
+          "https://cvecararuma.rs/cvecara-irig",
+          "https://cvecararuma.rs/cvecara-nova-pazova",
+          "https://cvecararuma.rs/cvecara-novi-sad",
+          "https://cvecararuma.rs/cvecara-ruma",
+          "https://cvecararuma.rs/cvecara-sabac",
+          "https://cvecararuma.rs/cvecara-sremska-mitrovica",
+          "https://cvecararuma.rs/cvecara-stara-pazova",
+          "https://cvecararuma.rs/dostava",
+          "https://cvecararuma.rs/dostava-cveca-ruma",
+          "https://cvecararuma.rs/dostava-cveca-u-sremu",
+          "https://cvecararuma.rs/dostava/dostava-cveca-adasevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-asanja",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bacinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-batrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-belegis",
+          "https://cvecararuma.rs/dostava/dostava-cveca-berkasovo",
+          "https://cvecararuma.rs/faq",
+          "https://cvecararuma.rs/kako-do-nas",
+          "https://cvecararuma.rs/kategorije",
+          "https://cvecararuma.rs/kontakt",
+          "https://cvecararuma.rs/pretraga",
+          "https://cvecararuma.rs/prilike",
+          "https://cvecararuma.rs/proizvodi",
+          "https://cvecararuma.rs/proizvodi/aranzman-poslednji-pozdrav",
+          "https://cvecararuma.rs/proizvodi/aranzman-saosecanje",
+          "https://cvecararuma.rs/proizvodi/aranzman-tihi-pozdrav",
+          "https://cvecararuma.rs/proizvodi/aranzman-tisina",
+          "https://cvecararuma.rs/proizvodi/buket-baloni-i-cvece",
+          "https://cvecararuma.rs/proizvodi/buket-bela-godisnjica",
+          "https://cvecararuma.rs/proizvodi/buket-deset-godina-ljubavi",
+          "https://cvecararuma.rs/proizvodi/buket-hvala-za-saradnju",
+          "https://cvecararuma.rs/proizvodi/buket-mirna-misao",
+          "https://cvecararuma.rs/proizvodi/buket-osamnaesti-rodjendan",
+          "https://cvecararuma.rs/proizvodi/buket-saucesce-beli-mir",
+          "https://cvecararuma.rs/proizvodi/buket-saucesce-krem",
+          "https://cvecararuma.rs/proizvodi/buket-sunce-za-rodjendan",
+          "https://cvecararuma.rs/proizvodi/buket-uspomena",
+          "https://cvecararuma.rs/proizvodi/buket-za-drugaricu-smile",
+          "https://cvecararuma.rs/proizvodi/buket-za-mamu-neznost",
+          "https://cvecararuma.rs/proizvodi/buket-zajednicki-trenutak",
+          "https://cvecararuma.rs/proizvodi/buket-zlatni-jubilej",
+          "https://cvecararuma.rs/proizvodi/crvene-ruze-ljubav",
+          "https://cvecararuma.rs/proizvodi/elegantan-beli-rodjendanski-buket",
+          "https://cvecararuma.rs/proizvodi/elegantna-korpa-neznosti",
+          "https://cvecararuma.rs/proizvodi/godisnjica-classic-red",
+          "https://cvecararuma.rs/proizvodi/godisnjica-pastel-elegance",
+          "https://cvecararuma.rs/proizvodi/godisnjica-silver-touch",
+          "https://cvecararuma.rs/proizvodi/korpa-saucesce",
+          "https://cvecararuma.rs/proizvodi/korpa-vecni-mir",
+          "https://cvecararuma.rs/proizvodi/kraljevska-crvena-elegancija",
+          "https://cvecararuma.rs/proizvodi/kutija-srce-od-ruza",
+          "https://cvecararuma.rs/proizvodi/ljubavni-pastelni-buket",
+          "https://cvecararuma.rs/proizvodi/mini-godisnjica",
+          "https://cvecararuma.rs/proizvodi/mini-love-buket",
+          "https://cvecararuma.rs/proizvodi/mini-rodjendanski-buket",
+          "https://cvecararuma.rs/proizvodi/orhideja-i-ruze-premium",
+          "https://cvecararuma.rs/proizvodi/pastelna-bajka-buket",
+          "https://cvecararuma.rs/proizvodi/poslovni-buket-prestige",
+          "https://cvecararuma.rs/proizvodi/premium-25-ruza",
+          "https://cvecararuma.rs/proizvodi/premium-kutija-vecna-ljubav",
+          "https://cvecararuma.rs/proizvodi/premium-ruze-za-rodjendan",
+          "https://cvecararuma.rs/proizvodi/rodjendanska-korpa-sreca",
+          "https://cvecararuma.rs/proizvodi/rodjendanska-kutija-pastel-deluxe",
+          "https://cvecararuma.rs/proizvodi/rodjendanski-box-radost",
+          "https://cvecararuma.rs/proizvodi/romanticna-harmonija-buket",
+          "https://cvecararuma.rs/proizvodi/rusticna-godisnjica",
+          "https://cvecararuma.rs/proizvodi/sareni-rodjendanski-miks",
+          "https://cvecararuma.rs/proizvodi/venac-dostojanstvo",
+          "https://cvecararuma.rs/proizvodi/venac-premium-beli"
+        ],
+        "jsonld_parse_errors": 0,
+        "jsonld_types": [
+          "BreadcrumbList",
+          "City",
+          "ContactPoint",
+          "Florist",
+          "GeoCoordinates",
+          "ItemList",
+          "ListItem",
+          "LocalBusiness",
+          "Offer",
+          "Order",
+          "OrderAction",
+          "Organization",
+          "PostalAddress",
+          "SearchAction",
+          "Service",
+          "WebSite"
+        ],
+        "noindex": false,
+        "path": "/proizvodi",
+        "ssr_h1_placeholder": true,
+        "status": 200,
+        "title": "Proizvodi | Cvećara Ruma | Cvećara Lotos Ruma",
+        "url": "https://cvecararuma.rs/proizvodi"
+      },
+      {
+        "canonical": "https://cvecararuma.rs/kategorije",
+        "content_type": "text/html; charset=utf-8",
+        "description": "Pregled kategorija proizvoda za dostavu za Ruma.",
+        "h1": "Učitavanje...",
+        "h1_count": 2,
+        "images_without_alt": 0,
+        "img_count": 0,
+        "img_lazy_count": 0,
+        "internal_links": [
+          "https://cvecararuma.rs/",
+          "https://cvecararuma.rs/checkout",
+          "https://cvecararuma.rs/cvecara-beograd",
+          "https://cvecararuma.rs/cvecara-indjija",
+          "https://cvecararuma.rs/cvecara-irig",
+          "https://cvecararuma.rs/cvecara-nova-pazova",
+          "https://cvecararuma.rs/cvecara-novi-sad",
+          "https://cvecararuma.rs/cvecara-ruma",
+          "https://cvecararuma.rs/cvecara-sabac",
+          "https://cvecararuma.rs/cvecara-sremska-mitrovica",
+          "https://cvecararuma.rs/cvecara-stara-pazova",
+          "https://cvecararuma.rs/dostava",
+          "https://cvecararuma.rs/dostava-cveca-ruma",
+          "https://cvecararuma.rs/dostava-cveca-u-sremu",
+          "https://cvecararuma.rs/dostava/dostava-cveca-adasevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-asanja",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bacinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-batrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-belegis",
+          "https://cvecararuma.rs/dostava/dostava-cveca-berkasovo",
+          "https://cvecararuma.rs/faq",
+          "https://cvecararuma.rs/kako-do-nas",
+          "https://cvecararuma.rs/kategorije",
+          "https://cvecararuma.rs/kategorije/buketi",
+          "https://cvecararuma.rs/kategorije/cvece-za-godisnjicu",
+          "https://cvecararuma.rs/kategorije/cvece-za-rodjendan",
+          "https://cvecararuma.rs/kategorije/cvece-za-slavu",
+          "https://cvecararuma.rs/kategorije/cvece-za-vencanje",
+          "https://cvecararuma.rs/kategorije/cvetne-kutije",
+          "https://cvecararuma.rs/kategorije/korpe-sa-cvecem",
+          "https://cvecararuma.rs/kategorije/pokloni-uz-cvece",
+          "https://cvecararuma.rs/kategorije/poslovni-pokloni",
+          "https://cvecararuma.rs/kategorije/ruze",
+          "https://cvecararuma.rs/kategorije/saucesce",
+          "https://cvecararuma.rs/kontakt",
+          "https://cvecararuma.rs/pretraga",
+          "https://cvecararuma.rs/prilike",
+          "https://cvecararuma.rs/proizvodi"
+        ],
+        "jsonld_parse_errors": 0,
+        "jsonld_types": [
+          "City",
+          "ContactPoint",
+          "Florist",
+          "GeoCoordinates",
+          "LocalBusiness",
+          "Offer",
+          "Order",
+          "OrderAction",
+          "Organization",
+          "PostalAddress",
+          "SearchAction",
+          "Service",
+          "WebSite"
+        ],
+        "noindex": false,
+        "path": "/kategorije",
+        "ssr_h1_placeholder": true,
+        "status": 200,
+        "title": "Kategorije cveća | Cvećara Ruma | Cvećara Lotos Ruma",
+        "url": "https://cvecararuma.rs/kategorije"
+      },
+      {
+        "canonical": "https://cvecararuma.rs/dostava",
+        "content_type": "text/html; charset=utf-8",
+        "description": "Dostava cveća u Rumi i Sremu uz prethodnu potvrdu.",
+        "h1": "Učitavanje...",
+        "h1_count": 2,
+        "images_without_alt": 0,
+        "img_count": 0,
+        "img_lazy_count": 0,
+        "internal_links": [
+          "https://cvecararuma.rs/",
+          "https://cvecararuma.rs/checkout",
+          "https://cvecararuma.rs/cvecara-beograd",
+          "https://cvecararuma.rs/cvecara-indjija",
+          "https://cvecararuma.rs/cvecara-irig",
+          "https://cvecararuma.rs/cvecara-nova-pazova",
+          "https://cvecararuma.rs/cvecara-novi-sad",
+          "https://cvecararuma.rs/cvecara-ruma",
+          "https://cvecararuma.rs/cvecara-sabac",
+          "https://cvecararuma.rs/cvecara-sremska-mitrovica",
+          "https://cvecararuma.rs/cvecara-stara-pazova",
+          "https://cvecararuma.rs/dostava",
+          "https://cvecararuma.rs/dostava-cveca-ruma",
+          "https://cvecararuma.rs/dostava-cveca-u-sremu",
+          "https://cvecararuma.rs/dostava/dostava-cveca-adasevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-asanja",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bacinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-batrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-belegis",
+          "https://cvecararuma.rs/dostava/dostava-cveca-berkasovo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-besenovacki-prnjavor",
+          "https://cvecararuma.rs/dostava/dostava-cveca-besenovo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-beska",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bikic-do",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bingula",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bosut",
+          "https://cvecararuma.rs/dostava/dostava-cveca-brestac",
+          "https://cvecararuma.rs/dostava/dostava-cveca-budjanovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-calma",
+          "https://cvecararuma.rs/dostava/dostava-cveca-cortanovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-dec",
+          "https://cvecararuma.rs/dostava/dostava-cveca-divos",
+          "https://cvecararuma.rs/dostava/dostava-cveca-dobrinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-dobrodol",
+          "https://cvecararuma.rs/dostava/dostava-cveca-donji-petrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-donji-tovarnik",
+          "https://cvecararuma.rs/dostava/dostava-cveca-erdevik",
+          "https://cvecararuma.rs/dostava/dostava-cveca-gibarac",
+          "https://cvecararuma.rs/dostava/dostava-cveca-golubinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-grabovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-grgetek",
+          "https://cvecararuma.rs/dostava/dostava-cveca-grgurevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-hrtkovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-ilinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-indjija",
+          "https://cvecararuma.rs/dostava/dostava-cveca-irig",
+          "https://cvecararuma.rs/dostava/dostava-cveca-jamena",
+          "https://cvecararuma.rs/dostava/dostava-cveca-jarak",
+          "https://cvecararuma.rs/dostava/dostava-cveca-jarkovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-jazak",
+          "https://cvecararuma.rs/dostava/dostava-cveca-karlovcic",
+          "https://cvecararuma.rs/dostava/dostava-cveca-klenak",
+          "https://cvecararuma.rs/dostava/dostava-cveca-kraljevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-krcedin",
+          "https://cvecararuma.rs/dostava/dostava-cveca-krnjesevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-krusedol-prnjavor",
+          "https://cvecararuma.rs/dostava/dostava-cveca-krusedol-selo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-kukujevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-kupinovo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-kuzmin",
+          "https://cvecararuma.rs/dostava/dostava-cveca-lacarak",
+          "https://cvecararuma.rs/dostava/dostava-cveca-lezimir",
+          "https://cvecararuma.rs/dostava/dostava-cveca-ljuba",
+          "https://cvecararuma.rs/dostava/dostava-cveca-ljukovo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-macvanska-mitrovica",
+          "https://cvecararuma.rs/dostava/dostava-cveca-mala-remeta",
+          "https://cvecararuma.rs/dostava/dostava-cveca-mali-radinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-mandjelos",
+          "https://cvecararuma.rs/dostava/dostava-cveca-maradik",
+          "https://cvecararuma.rs/dostava/dostava-cveca-martinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-molovin",
+          "https://cvecararuma.rs/dostava/dostava-cveca-morovic",
+          "https://cvecararuma.rs/dostava/dostava-cveca-neradin",
+          "https://cvecararuma.rs/dostava/dostava-cveca-nikinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-nocaj",
+          "https://cvecararuma.rs/dostava/dostava-cveca-nova-pazova",
+          "https://cvecararuma.rs/dostava/dostava-cveca-novi-banovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-novi-karlovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-novi-slankamen",
+          "https://cvecararuma.rs/dostava/dostava-cveca-obrez",
+          "https://cvecararuma.rs/dostava/dostava-cveca-ogar",
+          "https://cvecararuma.rs/dostava/dostava-cveca-pavlovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-pecinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-platicevo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-popinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-prhovo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-privina-glava",
+          "https://cvecararuma.rs/dostava/dostava-cveca-putinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-radenkovic",
+          "https://cvecararuma.rs/dostava/dostava-cveca-ravnje",
+          "https://cvecararuma.rs/dostava/dostava-cveca-rivica",
+          "https://cvecararuma.rs/dostava/dostava-cveca-salas-nocajski",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sasinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-satrinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sibac",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sid",
+          "https://cvecararuma.rs/dostava/dostava-cveca-simanovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sisatovac",
+          "https://cvecararuma.rs/dostava/dostava-cveca-slankamenacki-vinogradi",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sot",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sremska-mitrovica",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sremska-raca",
+          "https://cvecararuma.rs/dostava/dostava-cveca-sremski-mihaljevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-stara-bingula",
+          "https://cvecararuma.rs/dostava/dostava-cveca-stara-pazova",
+          "https://cvecararuma.rs/dostava/dostava-cveca-stari-banovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-stari-slankamen",
+          "https://cvecararuma.rs/dostava/dostava-cveca-stejanovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-subotiste",
+          "https://cvecararuma.rs/dostava/dostava-cveca-suljam",
+          "https://cvecararuma.rs/dostava/dostava-cveca-surduk",
+          "https://cvecararuma.rs/dostava/dostava-cveca-vasica",
+          "https://cvecararuma.rs/dostava/dostava-cveca-velika-remeta",
+          "https://cvecararuma.rs/dostava/dostava-cveca-veliki-radinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-visnjicevo",
+          "https://cvecararuma.rs/dostava/dostava-cveca-vitojevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-voganj",
+          "https://cvecararuma.rs/dostava/dostava-cveca-vojka",
+          "https://cvecararuma.rs/dostava/dostava-cveca-vrdnik",
+          "https://cvecararuma.rs/dostava/dostava-cveca-zarkovac",
+          "https://cvecararuma.rs/dostava/dostava-cveca-zasavica-1",
+          "https://cvecararuma.rs/dostava/dostava-cveca-zasavica-2",
+          "https://cvecararuma.rs/faq",
+          "https://cvecararuma.rs/kako-do-nas",
+          "https://cvecararuma.rs/kategorije",
+          "https://cvecararuma.rs/kontakt",
+          "https://cvecararuma.rs/pretraga",
+          "https://cvecararuma.rs/prilike",
+          "https://cvecararuma.rs/proizvodi"
+        ],
+        "jsonld_parse_errors": 0,
+        "jsonld_types": [
+          "City",
+          "ContactPoint",
+          "Florist",
+          "GeoCoordinates",
+          "LocalBusiness",
+          "Offer",
+          "Order",
+          "OrderAction",
+          "Organization",
+          "PostalAddress",
+          "SearchAction",
+          "Service",
+          "WebSite"
+        ],
+        "noindex": false,
+        "path": "/dostava",
+        "ssr_h1_placeholder": true,
+        "status": 200,
+        "title": "Dostava cveća Ruma | Cvećara Lotos Ruma",
+        "url": "https://cvecararuma.rs/dostava"
+      },
+      {
+        "canonical": "https://cvecararuma.rs/kontakt",
+        "content_type": "text/html; charset=utf-8",
+        "description": "Cvećara Lotos Ruma — buketi, ruže, aranžmani i dostava cveća.",
+        "h1": "Učitavanje...",
+        "h1_count": 2,
+        "images_without_alt": 0,
+        "img_count": 0,
+        "img_lazy_count": 0,
+        "internal_links": [
+          "https://cvecararuma.rs/",
+          "https://cvecararuma.rs/checkout",
+          "https://cvecararuma.rs/cvecara-beograd",
+          "https://cvecararuma.rs/cvecara-indjija",
+          "https://cvecararuma.rs/cvecara-irig",
+          "https://cvecararuma.rs/cvecara-nova-pazova",
+          "https://cvecararuma.rs/cvecara-novi-sad",
+          "https://cvecararuma.rs/cvecara-ruma",
+          "https://cvecararuma.rs/cvecara-sabac",
+          "https://cvecararuma.rs/cvecara-sremska-mitrovica",
+          "https://cvecararuma.rs/cvecara-stara-pazova",
+          "https://cvecararuma.rs/dostava",
+          "https://cvecararuma.rs/dostava-cveca-ruma",
+          "https://cvecararuma.rs/dostava-cveca-u-sremu",
+          "https://cvecararuma.rs/dostava/dostava-cveca-adasevci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-asanja",
+          "https://cvecararuma.rs/dostava/dostava-cveca-bacinci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-batrovci",
+          "https://cvecararuma.rs/dostava/dostava-cveca-belegis",
+          "https://cvecararuma.rs/dostava/dostava-cveca-berkasovo",
+          "https://cvecararuma.rs/faq",
+          "https://cvecararuma.rs/kako-do-nas",
+          "https://cvecararuma.rs/kategorije",
+          "https://cvecararuma.rs/kontakt",
+          "https://cvecararuma.rs/pretraga",
+          "https://cvecararuma.rs/prilike",
+          "https://cvecararuma.rs/proizvodi"
+        ],
+        "jsonld_parse_errors": 0,
+        "jsonld_types": [
+          "City",
+          "ContactPoint",
+          "Florist",
+          "GeoCoordinates",
+          "LocalBusiness",
+          "Offer",
+          "Order",
+          "OrderAction",
+          "Organization",
+          "PostalAddress",
+          "SearchAction",
+          "Service",
+          "WebSite"
+        ],
+        "noindex": false,
+        "path": "/kontakt",
+        "ssr_h1_placeholder": true,
+        "status": 200,
+        "title": "Kontakt | Cvećara Ruma | Cvećara Lotos Ruma",
+        "url": "https://cvecararuma.rs/kontakt"
+      }
+    ],
+    "robots": {
+      "allows_home_googlebot": true,
+      "allows_sample_googlebot": {
+        "/": true,
+        "/dostava": true,
+        "/kategorije": true,
+        "/kontakt": true,
+        "/proizvodi": true
+      },
+      "status": 200,
+      "url": "https://cvecararuma.rs/robots.txt"
+    },
+    "sitemap": {
+      "is_sitemap_index": false,
+      "loc_count": 88,
+      "sample_urls": [
+        "https://cvecararuma.rs",
+        "https://cvecararuma.rs/cvecara-ruma",
+        "https://cvecararuma.rs/proizvodi",
+        "https://cvecararuma.rs/kategorije",
+        "https://cvecararuma.rs/prilike"
+      ],
+      "status": 200,
+      "url": "https://cvecararuma.rs/sitemap.xml"
+    }
+  },
+  "created_at": "2026-12-15T02:46:23+01:00",
+  "gsc": {
+    "countries": [
+      {
+        "clicks": 84,
+        "country": "srb",
+        "ctr": 0.02994,
+        "impressions": 2806,
+        "position": 5.89
+      },
+      {
+        "clicks": 4,
+        "country": "usa",
+        "ctr": 0.23529,
+        "impressions": 17,
+        "position": 4.82
+      },
+      {
+        "clicks": 3,
+        "country": "bih",
+        "ctr": 0.08824,
+        "impressions": 34,
+        "position": 5.24
+      },
+      {
+        "clicks": 1,
+        "country": "are",
+        "ctr": 0.33333,
+        "impressions": 3,
+        "position": 1.0
+      },
+      {
+        "clicks": 1,
+        "country": "aut",
+        "ctr": 0.04,
+        "impressions": 25,
+        "position": 6.56
+      },
+      {
+        "clicks": 1,
+        "country": "bel",
+        "ctr": 1.0,
+        "impressions": 1,
+        "position": 11.0
+      },
+      {
+        "clicks": 1,
+        "country": "can",
+        "ctr": 0.11111,
+        "impressions": 9,
+        "position": 5.0
+      },
+      {
+        "clicks": 1,
+        "country": "cyp",
+        "ctr": 1.0,
+        "impressions": 1,
+        "position": 2.0
+      },
+      {
+        "clicks": 1,
+        "country": "hrv",
+        "ctr": 0.03448,
+        "impressions": 29,
+        "position": 4.48
+      },
+      {
+        "clicks": 1,
+        "country": "mne",
+        "ctr": 0.07143,
+        "impressions": 14,
+        "position": 4.71
+      },
+      {
+        "clicks": 1,
+        "country": "nld",
+        "ctr": 0.25,
+        "impressions": 4,
+        "position": 4.75
+      },
+      {
+        "clicks": 0,
+        "country": "alb",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 45.0
+      },
+      {
+        "clicks": 0,
+        "country": "arg",
+        "ctr": 0.0,
+        "impressions": 5,
+        "position": 43.4
+      },
+      {
+        "clicks": 0,
+        "country": "aus",
+        "ctr": 0.0,
+        "impressions": 5,
+        "position": 3.4
+      },
+      {
+        "clicks": 0,
+        "country": "bgd",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 16.0
+      },
+      {
+        "clicks": 0,
+        "country": "bgr",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 4.5
+      },
+      {
+        "clicks": 0,
+        "country": "bra",
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 27.75
+      },
+      {
+        "clicks": 0,
+        "country": "che",
+        "ctr": 0.0,
+        "impressions": 11,
+        "position": 6.36
+      },
+      {
+        "clicks": 0,
+        "country": "chl",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 72.0
+      },
+      {
+        "clicks": 0,
+        "country": "cog",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 21.0
+      },
+      {
+        "clicks": 0,
+        "country": "col",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 83.0
+      },
+      {
+        "clicks": 0,
+        "country": "deu",
+        "ctr": 0.0,
+        "impressions": 36,
+        "position": 5.36
+      },
+      {
+        "clicks": 0,
+        "country": "esp",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0
+      },
+      {
+        "clicks": 0,
+        "country": "eth",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 6.0
+      },
+      {
+        "clicks": 0,
+        "country": "fra",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 8.0
+      },
+      {
+        "clicks": 0,
+        "country": "grc",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 6.0
+      },
+      {
+        "clicks": 0,
+        "country": "hun",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 9.0
+      },
+      {
+        "clicks": 0,
+        "country": "ind",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 64.5
+      },
+      {
+        "clicks": 0,
+        "country": "irl",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0
+      },
+      {
+        "clicks": 0,
+        "country": "ita",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 12.0
+      },
+      {
+        "clicks": 0,
+        "country": "ken",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 74.0
+      },
+      {
+        "clicks": 0,
+        "country": "mex",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 35.0
+      },
+      {
+        "clicks": 0,
+        "country": "mkd",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 7.0
+      },
+      {
+        "clicks": 0,
+        "country": "nga",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 81.0
+      },
+      {
+        "clicks": 0,
+        "country": "nor",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0
+      },
+      {
+        "clicks": 0,
+        "country": "phl",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 65.5
+      },
+      {
+        "clicks": 0,
+        "country": "pol",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 36.0
+      },
+      {
+        "clicks": 0,
+        "country": "rou",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 11.0
+      },
+      {
+        "clicks": 0,
+        "country": "svn",
+        "ctr": 0.0,
+        "impressions": 7,
+        "position": 6.86
+      },
+      {
+        "clicks": 0,
+        "country": "swe",
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 1.0
+      },
+      {
+        "clicks": 0,
+        "country": "ven",
+        "ctr": 0.0,
+        "impressions": 5,
+        "position": 16.6
+      },
+      {
+        "clicks": 0,
+        "country": "vnm",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 22.0
+      },
+      {
+        "clicks": 0,
+        "country": "xkk",
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 5.33
+      },
+      {
+        "clicks": 0,
+        "country": "zaf",
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 93.0
+      }
+    ],
+    "current_window": {
+      "end": "2026-12-12",
+      "start": "2026-11-15"
+    },
+    "devices": [
+      {
+        "clicks": 88,
+        "ctr": 0.03107,
+        "device": "MOBILE",
+        "impressions": 2832,
+        "position": 6.09
+      },
+      {
+        "clicks": 11,
+        "ctr": 0.05164,
+        "device": "DESKTOP",
+        "impressions": 213,
+        "position": 7.98
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "device": "TABLET",
+        "impressions": 6,
+        "position": 5.17
+      }
+    ],
+    "image_search_totals": {
+      "clicks": 13,
+      "ctr": 0.01137,
+      "impressions": 1143,
+      "position": 31.51
+    },
+    "inspections": [
+      {
+        "coverageState": "Послата је и индексирана",
+        "googleCanonical": "https://cvecararuma.rs/",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-12T21:25:44Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "sitemap": null,
+        "url": "https://cvecararuma.rs/",
+        "userCanonical": "https://cvecararuma.rs/",
+        "verdict": "PASS"
+      },
+      {
+        "coverageState": "Послата је и индексирана",
+        "googleCanonical": "https://cvecararuma.rs/proizvodi",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-10T05:08:28Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "sitemap": null,
+        "url": "https://cvecararuma.rs/proizvodi",
+        "userCanonical": "https://cvecararuma.rs/proizvodi",
+        "verdict": "PASS"
+      },
+      {
+        "coverageState": "Послата је и индексирана",
+        "googleCanonical": "https://cvecararuma.rs/kategorije",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-12-11T18:40:17Z",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsTxtState": "ALLOWED",
+        "sitemap": null,
+        "url": "https://cvecararuma.rs/kategorije",
+        "userCanonical": "https://cvecararuma.rs/kategorije",
+        "verdict": "PASS"
+      }
+    ],
+    "keywords": [
+      {
+        "current": {
+          "clicks": 20,
+          "ctr": 0.07194,
+          "impressions": 278,
+          "position": 1.92
+        },
+        "previous": {
+          "clicks": 14,
+          "ctr": 0.05166,
+          "impressions": 271,
+          "position": 2.5
+        },
+        "query": "cvecara ruma"
+      },
+      {
+        "current": {
+          "clicks": 2,
+          "ctr": 0.07143,
+          "impressions": 28,
+          "position": 1.86
+        },
+        "previous": {
+          "clicks": 2,
+          "ctr": 0.06667,
+          "impressions": 30,
+          "position": 1.6
+        },
+        "query": "cvećara ruma"
+      },
+      {
+        "current": {
+          "clicks": 4,
+          "ctr": 0.04494,
+          "impressions": 89,
+          "position": 2.1
+        },
+        "previous": {
+          "clicks": 1,
+          "ctr": 0.01562,
+          "impressions": 64,
+          "position": 1.97
+        },
+        "query": "cvecare ruma"
+      },
+      {
+        "current": {
+          "clicks": 0,
+          "ctr": 0.0,
+          "impressions": 1,
+          "position": 1.0
+        },
+        "previous": {
+          "clicks": 2,
+          "ctr": 0.16667,
+          "impressions": 12,
+          "position": 1.0
+        },
+        "query": "cvecara lotos ruma"
+      },
+      {
+        "current": null,
+        "previous": null,
+        "query": "dostava cveca ruma"
+      }
+    ],
+    "previous_totals": {
+      "clicks": 92,
+      "ctr": 0.03046,
+      "impressions": 3020,
+      "position": 6.07
+    },
+    "previous_weekly_totals": {
+      "clicks": 23,
+      "ctr": 0.03453,
+      "impressions": 666,
+      "position": 6.7
+    },
+    "previous_window": {
+      "end": "2026-11-14",
+      "start": "2026-10-18"
+    },
+    "search_appearances": [
+      {
+        "appearance": "PRODUCT_SNIPPETS",
+        "clicks": 1,
+        "ctr": 0.00633,
+        "impressions": 158,
+        "position": 11.13
+      }
+    ],
+    "source": "Google Search Console API; finalized data; Web search",
+    "top_pages": [
+      {
+        "clicks": 59,
+        "ctr": 0.07366,
+        "impressions": 801,
+        "position": 4.15,
+        "url": "https://cvecararuma.rs/"
+      },
+      {
+        "clicks": 7,
+        "ctr": 0.01246,
+        "impressions": 562,
+        "position": 7.7,
+        "url": "https://cvecararuma.rs/cvecara-sabac"
+      },
+      {
+        "clicks": 6,
+        "ctr": 0.02956,
+        "impressions": 203,
+        "position": 6.24,
+        "url": "https://cvecararuma.rs/cvecara-nova-pazova"
+      },
+      {
+        "clicks": 6,
+        "ctr": 0.05357,
+        "impressions": 112,
+        "position": 7.89,
+        "url": "https://cvecararuma.rs/dostava-cveca-u-sremu"
+      },
+      {
+        "clicks": 4,
+        "ctr": 0.03077,
+        "impressions": 130,
+        "position": 8.8,
+        "url": "https://cvecararuma.rs/cvecara-stara-pazova"
+      },
+      {
+        "clicks": 3,
+        "ctr": 0.00636,
+        "impressions": 472,
+        "position": 1.78,
+        "url": "http://cvecararuma.rs/"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.02062,
+        "impressions": 97,
+        "position": 5.31,
+        "url": "https://cvecararuma.rs/cvecara-ruma"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.0241,
+        "impressions": 83,
+        "position": 8.65,
+        "url": "https://cvecararuma.rs/cvecara-sremska-mitrovica"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.0274,
+        "impressions": 73,
+        "position": 8.03,
+        "url": "https://cvecararuma.rs/kategorije"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.01639,
+        "impressions": 61,
+        "position": 10.43,
+        "url": "https://cvecararuma.rs/cvecara-beograd"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.00427,
+        "impressions": 234,
+        "position": 8.41,
+        "url": "https://cvecararuma.rs/cvecara-indjija"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.01351,
+        "impressions": 74,
+        "position": 9.62,
+        "url": "https://cvecararuma.rs/kategorije/buketi"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.2,
+        "impressions": 5,
+        "position": 29.6,
+        "url": "https://cvecararuma.rs/kategorije/cvece-za-vencanje"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.02083,
+        "impressions": 48,
+        "position": 5.85,
+        "url": "https://cvecararuma.rs/kategorije/korpe-sa-cvecem"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.02941,
+        "impressions": 34,
+        "position": 12.47,
+        "url": "https://cvecararuma.rs/kategorije/pokloni-uz-cvece"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.02632,
+        "impressions": 38,
+        "position": 5.47,
+        "url": "https://cvecararuma.rs/kategorije/ruze"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.01087,
+        "impressions": 92,
+        "position": 7.63,
+        "url": "https://cvecararuma.rs/proizvodi"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.0303,
+        "impressions": 33,
+        "position": 3.88,
+        "url": "https://cvecararuma.rs/proizvodi/buket-saucesce-beli-mir"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.02222,
+        "impressions": 45,
+        "position": 7.49,
+        "url": "https://cvecararuma.rs/proizvodi/orhideja-i-ruze-premium"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 51,
+        "position": 5.69,
+        "url": "https://cvecararuma.rs/cvecara-irig"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 57,
+        "position": 9.28,
+        "url": "https://cvecararuma.rs/dostava"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 46,
+        "position": 8.37,
+        "url": "https://cvecararuma.rs/dostava-cveca-ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 15,
+        "position": 6.47,
+        "url": "https://cvecararuma.rs/faq"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 67,
+        "position": 8.04,
+        "url": "https://cvecararuma.rs/kako-do-nas"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 22.5,
+        "url": "https://cvecararuma.rs/kategorije/cvece-za-rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 18,
+        "position": 15.89,
+        "url": "https://cvecararuma.rs/kategorije/cvece-za-slavu"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 59,
+        "position": 10.41,
+        "url": "https://cvecararuma.rs/kategorije/cvetne-kutije"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 7,
+        "position": 7.43,
+        "url": "https://cvecararuma.rs/kategorije/poslovni-pokloni"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 4.67,
+        "url": "https://cvecararuma.rs/kategorije/saucesce"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 36,
+        "position": 3.53,
+        "url": "https://cvecararuma.rs/kontakt"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 98,
+        "position": 8.89,
+        "url": "https://cvecararuma.rs/o-nama"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 8.75,
+        "url": "https://cvecararuma.rs/politika-privatnosti"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 7.0,
+        "url": "https://cvecararuma.rs/prilike"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "url": "https://cvecararuma.rs/prilike/dan-zaljubljenih"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 8.5,
+        "url": "https://cvecararuma.rs/prilike/rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 2.75,
+        "url": "https://cvecararuma.rs/prilike/saucesce"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 1.5,
+        "url": "https://cvecararuma.rs/prilike/slava"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "url": "https://cvecararuma.rs/proizvodi/aranzman-saosecanje"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 6,
+        "position": 5.33,
+        "url": "https://cvecararuma.rs/proizvodi/aranzman-tihi-pozdrav"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 7.0,
+        "url": "https://cvecararuma.rs/proizvodi/buket-deset-godina-ljubavi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 7,
+        "position": 5.29,
+        "url": "https://cvecararuma.rs/proizvodi/buket-hvala-za-saradnju"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "url": "https://cvecararuma.rs/proizvodi/buket-saucesce-krem"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 14.0,
+        "url": "https://cvecararuma.rs/proizvodi/buket-sunce-za-rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 8.0,
+        "url": "https://cvecararuma.rs/proizvodi/buket-uspomena"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 51,
+        "position": 5.57,
+        "url": "https://cvecararuma.rs/proizvodi/buket-za-mamu-neznost"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 21,
+        "position": 3.81,
+        "url": "https://cvecararuma.rs/proizvodi/buket-zlatni-jubilej"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 52,
+        "position": 8.35,
+        "url": "https://cvecararuma.rs/proizvodi/crvene-ruze-ljubav"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 6,
+        "position": 7.33,
+        "url": "https://cvecararuma.rs/proizvodi/elegantna-korpa-neznosti"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 7.33,
+        "url": "https://cvecararuma.rs/proizvodi/godisnjica-classic-red"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 7.0,
+        "url": "https://cvecararuma.rs/proizvodi/godisnjica-pastel-elegance"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 8,
+        "position": 10.75,
+        "url": "https://cvecararuma.rs/proizvodi/korpa-vecni-mir"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 18,
+        "position": 2.06,
+        "url": "https://cvecararuma.rs/proizvodi/kraljevska-crvena-elegancija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 24,
+        "position": 5.33,
+        "url": "https://cvecararuma.rs/proizvodi/kutija-srce-od-ruza"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 4.33,
+        "url": "https://cvecararuma.rs/proizvodi/pastelna-bajka-buket"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 13,
+        "position": 13.15,
+        "url": "https://cvecararuma.rs/proizvodi/poslovni-buket-prestige"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 31,
+        "position": 10.74,
+        "url": "https://cvecararuma.rs/proizvodi/premium-25-ruza"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 12,
+        "position": 6.08,
+        "url": "https://cvecararuma.rs/proizvodi/premium-kutija-vecna-ljubav"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 25,
+        "position": 10.28,
+        "url": "https://cvecararuma.rs/proizvodi/premium-ruze-za-rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 14,
+        "position": 3.93,
+        "url": "https://cvecararuma.rs/proizvodi/rodjendanska-kutija-pastel-deluxe"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 5.0,
+        "url": "https://cvecararuma.rs/proizvodi/rusticna-godisnjica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 5.67,
+        "url": "https://cvecararuma.rs/proizvodi/sareni-rodjendanski-miks"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 5.0,
+        "url": "https://cvecararuma.rs/proizvodi/venac-dostojanstvo"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 9,
+        "position": 13.44,
+        "url": "https://cvecararuma.rs/proizvodi/venac-premium-beli"
+      }
+    ],
+    "top_queries": [
+      {
+        "clicks": 20,
+        "ctr": 0.07194,
+        "impressions": 278,
+        "position": 1.92,
+        "query": "cvecara ruma"
+      },
+      {
+        "clicks": 4,
+        "ctr": 0.04494,
+        "impressions": 89,
+        "position": 2.1,
+        "query": "cvecare ruma"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.025,
+        "impressions": 80,
+        "position": 5.97,
+        "query": "cvecara nova pazova"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.02299,
+        "impressions": 87,
+        "position": 7.54,
+        "query": "cvecare sabac"
+      },
+      {
+        "clicks": 2,
+        "ctr": 0.07143,
+        "impressions": 28,
+        "position": 1.86,
+        "query": "cvećara ruma"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.07143,
+        "impressions": 14,
+        "position": 7.5,
+        "query": "cvecara"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.025,
+        "impressions": 40,
+        "position": 6.12,
+        "query": "cvecara lotos"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.00532,
+        "impressions": 188,
+        "position": 7.91,
+        "query": "cvecara sabac"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.2,
+        "impressions": 5,
+        "position": 9.6,
+        "query": "cvecare stara pazova"
+      },
+      {
+        "clicks": 1,
+        "ctr": 1.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "dostava"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.33333,
+        "impressions": 3,
+        "position": 1.0,
+        "query": "moze"
+      },
+      {
+        "clicks": 1,
+        "ctr": 0.1,
+        "impressions": 10,
+        "position": 2.1,
+        "query": "ruma cvecara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "30e"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "a u novoj pazovi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 33.0,
+        "query": "balon buketi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 10.0,
+        "query": "balon rumi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 13,
+        "position": 8.85,
+        "query": "baloni ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 8.0,
+        "query": "bloemen"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "boketi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 4.0,
+        "query": "buket"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 3.5,
+        "query": "buket cveca za rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 32.0,
+        "query": "buket umjetnog cvijeća"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "buket za 18 rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 7,
+        "position": 2.86,
+        "query": "buket za mamu"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "buket za rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 33.0,
+        "query": "buketi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "buketi cveca"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 5.0,
+        "query": "buketi za rođendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 5.0,
+        "query": "cena"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 81,
+        "position": 8.8,
+        "query": "cvecara indjija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 16.0,
+        "query": "cvecara lotos pozarevac"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "cvecara lotos ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 6.25,
+        "query": "cvecara lotus"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 8.0,
+        "query": "cvecara near me"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 18.0,
+        "query": "cvecara novi banovci"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 9.67,
+        "query": "cvecara orhideja"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 12,
+        "position": 4.67,
+        "query": "cvecara orhideja ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 10.25,
+        "query": "cvecara pecinci"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 23,
+        "position": 2.52,
+        "query": "cvecara ruma radno vreme"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 14.0,
+        "query": "cvecara ruza subotica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 9.67,
+        "query": "cvecara sabac cenovnik"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 12,
+        "position": 6.92,
+        "query": "cvecara sabac dostava"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 4.0,
+        "query": "cvecara sabac vojvode misica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 11.0,
+        "query": "cvecara simanovci"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 11,
+        "position": 11.45,
+        "query": "cvecara sremska mitrovica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 43,
+        "position": 9.81,
+        "query": "cvecara stara pazova"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 21.0,
+        "query": "cvecara sunce lazarevac"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "cvecara u blizini"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 23,
+        "position": 9.48,
+        "query": "cvecare indjija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 28.0,
+        "query": "cvecare sabac radno vreme"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 7.67,
+        "query": "cvecare sremska mitrovica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 22.5,
+        "query": "cvece i baloni"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 7.0,
+        "query": "cvece za poklon"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 7.0,
+        "query": "cvece za rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 9.5,
+        "query": "cvece za slavu"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 6.5,
+        "query": "cvece za slavu slike"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "cvecera"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 60.0,
+        "query": "cvetic beograd"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "cvetna bajka"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "cvećara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 6,
+        "position": 9.33,
+        "query": "cvećara inđija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 7,
+        "position": 4.86,
+        "query": "cvećara lotos"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 11.0,
+        "query": "cvećara near me"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 31.0,
+        "query": "cvećara online"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 4.5,
+        "query": "cvećara orhideja ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 14,
+        "position": 10.43,
+        "query": "cvećara stara pazova"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 11,
+        "position": 7.18,
+        "query": "cvećara šabac"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 14.0,
+        "query": "cvećare sremska mitrovica"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 10.0,
+        "query": "cveće za rođendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 6.33,
+        "query": "cveće za slavu"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 3.0,
+        "query": "da"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0,
+        "query": "daj jos neki predlog"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "devojka"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 22.5,
+        "query": "dostava cveca beograd"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "dostava cveca srbija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 52.0,
+        "query": "dostava ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 5.0,
+        "query": "fb"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "fleuriste autour de moi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0,
+        "query": "gde kupiti u rumi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "jeftini buketi cveca"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 9.33,
+        "query": "korpa cveca za rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 6.5,
+        "query": "korpa sa cvecem"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 6.0,
+        "query": "korpe sa cvecem"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 51.0,
+        "query": "lizijantus buket cena"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 35,
+        "position": 5.97,
+        "query": "lotos cvecara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0,
+        "query": "lotos design"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 9.0,
+        "query": "lotos online"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 10,
+        "position": 4.3,
+        "query": "lotus cvecara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 2.0,
+        "query": "malo lepse"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "moja cvecara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "najpovoljnija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 5.0,
+        "query": "nađi najjeftinije"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 10.0,
+        "query": "netflora"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 10,
+        "position": 5.6,
+        "query": "orhideja ruma"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0,
+        "query": "poklon korpe sa cvecem"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "poruke slike za saučešće"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 8.0,
+        "query": "rodjendanski buketi cveca"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 9.0,
+        "query": "rođendanski buketi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 11.0,
+        "query": "ruze za rodjendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "ruze za rodjendan slike"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 8.67,
+        "query": "ruže za rođendan"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 4,
+        "position": 6.5,
+        "query": "sabac cvecara"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 1.0,
+        "query": "saksijsko cvece"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 2.0,
+        "query": "sanseverija"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 3,
+        "position": 9.67,
+        "query": "srce od ruža"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "stara pazova"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 47.0,
+        "query": "stari vitojevci"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 4.0,
+        "query": "u pazovi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "u rumi"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 7.0,
+        "query": "vecni mir"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 48.0,
+        "query": "vecni pomen"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 3.0,
+        "query": "za sahranu"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 9.0,
+        "query": "za sutra"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 20.0,
+        "query": "zemlja cveca lotos"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 2,
+        "position": 7.5,
+        "query": "zlatni lotos"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 52.0,
+        "query": "букет"
+      },
+      {
+        "clicks": 0,
+        "ctr": 0.0,
+        "impressions": 1,
+        "position": 46.0,
+        "query": "букету"
+      }
+    ],
+    "totals": {
+      "clicks": 99,
+      "ctr": 0.03245,
+      "impressions": 3051,
+      "position": 6.22
+    },
+    "weekly_totals": {
+      "clicks": 24,
+      "ctr": 0.03529,
+      "impressions": 680,
+      "position": 6.64
+    },
+    "weekly_window": {
+      "end": "2026-12-12",
+      "start": "2026-12-06"
+    }
+  },
+  "monitor_date": "2026-12-15",
+  "schema_version": 2,
+  "site_id": "ruma"
+}
