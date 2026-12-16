@@ -1,6 +1,6 @@
 # SEO izveštaj — Cvećara Inđija — Lotos
 
-Generisano: 2026-12-16T03:21:08+01:00  |  Domen: https://cvecaraindjija.rs
+Generisano: 2026-12-16T18:15:53+01:00  |  Domen: https://cvecaraindjija.rs
 
 ## Google Search Console — Web pretraga
 Period: 2026-11-16 do 2026-12-13 (finalizovani podaci)
