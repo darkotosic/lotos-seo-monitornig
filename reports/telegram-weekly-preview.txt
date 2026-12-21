@@ -1,4 +1,4 @@
-LOTOS SEO | NEDELJNI AUDIT | 2026-12-15
+LOTOS SEO | NEDELJNI AUDIT | 2026-12-21
 Stvarni tehnički nalazi; preporuke zahtevaju ljudsku proveru.
 
 Cvećara Lotos Ruma
@@ -10,7 +10,7 @@ PageSpeed: 0 uspešnih merenja
 Cvećara Inđija — Lotos
 Sitemap: 76 URL-ova
 Crawler: 76/76 HTTP 200
-Content/schema/image nalaza: 126
+Content/schema/image nalaza: 127
 PageSpeed: 0 uspešnih merenja
 
 Kompletna analiza: GitHub / reports/*-audit.md
