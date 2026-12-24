@@ -1,29 +1,29 @@
-LOTOS SEO MONITORING | 2026-12-23
+LOTOS SEO MONITORING | 2026-12-24
 Google Search Console · Web · poslednjih 28 dana (sa zakašnjenjem)
 
 Cvećara Lotos Ruma | https://cvecararuma.rs
-Period: 2026-11-23 — 2026-12-20
-Klikovi: 81 (-17%)
-Prikazi: 2.751 (-15%)
-CTR: 2.9%
+Period: 2026-11-24 — 2026-12-21
+Klikovi: 83 (-14%)
+Prikazi: 2.723 (-16%)
+CTR: 3.0%
 Prosečna pozicija: 6.5 (lošije 0.4)
 Upiti (prosečne pozicije):
-- cvecara ruma: 2.0 (bolje 0.5) · 262 prikaza
-- cvecare ruma: 2.4 (lošije 0.6) · 78 prikaza
-- cvećara ruma: 2.1 (lošije 0.5) · 20 prikaza
+- cvecara ruma: 2.0 (bolje 0.5) · 265 prikaza
+- cvecare ruma: 2.5 (lošije 0.6) · 77 prikaza
+- cvećara ruma: 2.1 (lošije 0.5) · 22 prikaza
 URL Inspection uzorak: 3 indeksirano, 0 problem, 0 nepoznato
 HTTP: 5/5 odgovora 200
 
 Cvećara Inđija — Lotos | https://cvecaraindjija.rs
-Period: 2026-11-23 — 2026-12-20
+Period: 2026-11-24 — 2026-12-21
 Klikovi: 38 (-25%)
-Prikazi: 605 (-11%)
+Prikazi: 602 (-12%)
 CTR: 6.3%
 Prosečna pozicija: 6.0 (bolje 0.4)
 Upiti (prosečne pozicije):
-- cvecara indjija: 2.8 (bolje 1.2) · 78 prikaza
-- cvecare indjija: 2.6 (lošije 0.2) · 25 prikaza
-- cvećara inđija: 1.9 (bolje 0.1) · 7 prikaza
+- cvecara indjija: 2.9 (bolje 1.2) · 79 prikaza
+- cvecare indjija: 2.6 (lošije 0.4) · 25 prikaza
+- cvećara inđija: 1.8 (bolje 0.1) · 5 prikaza
 URL Inspection uzorak: 5 indeksirano, 0 problem, 0 nepoznato
 HTTP: 6/6 odgovora 200
 
