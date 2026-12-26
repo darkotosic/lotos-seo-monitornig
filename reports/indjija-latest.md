@@ -1,34 +1,34 @@
 # SEO izveštaj — Cvećara Inđija — Lotos
 
-Generisano: 2026-12-25T14:49:03+01:00  |  Domen: https://cvecaraindjija.rs
+Generisano: 2026-12-26T14:05:58+01:00  |  Domen: https://cvecaraindjija.rs
 
 ## Google Search Console — Web pretraga
-Period: 2026-11-25 do 2026-12-22 (finalizovani podaci)
+Period: 2026-11-26 do 2026-12-23 (finalizovani podaci)
 
 | Pokazatelj | Tekući period | Prethodni period |
 |---|---:|---:|
 | Klikovi | 38 | 47 |
-| Prikazi | 597 | 693 |
-| CTR | 6.4% | 6.8% |
-| Prosečna pozicija | 6.3 | 6.3 |
+| Prikazi | 590 | 681 |
+| CTR | 6.4% | 6.9% |
+| Prosečna pozicija | 6.3 | 6.0 |
 
 ## Nedeljno poređenje — 7 + 7 dana
 
-Period: 2026-12-16 do 2026-12-22
+Period: 2026-12-17 do 2026-12-23
 
 | Pokazatelj | Poslednjih 7 dana | Prethodnih 7 dana |
 |---|---:|---:|
-| Klikovi | 7 | 11 |
-| Prikazi | 143 | 161 |
-| Pozicija | 6.8 | 5.7 |
+| Klikovi | 9 | 11 |
+| Prikazi | 142 | 154 |
+| Pozicija | 6.9 | 5.4 |
 
 ## Ključne reči
 
 | Upit | Klikovi | Prikazi | CTR | Pozicija | Prethodna pozicija |
 |---|---:|---:|---:|---:|---:|
-| cvecara indjija | 9 | 79 | 11.4% | 2.9 | 4.1 |
-| cvećara inđija | 1 | 4 | 25.0% | 2.0 | 1.9 |
-| cvecare indjija | 1 | 22 | 4.5% | 2.5 | 2.3 |
+| cvecara indjija | 9 | 77 | 11.7% | 2.9 | 2.3 |
+| cvećara inđija | 1 | 3 | 33.3% | 2.0 | 1.9 |
+| cvecare indjija | 1 | 21 | 4.8% | 2.5 | 2.3 |
 | dostava cveca indjija | N/D | N/D | N/D | N/D | N/D |
 | buketi indjija | N/D | N/D | N/D | N/D | N/D |
 
@@ -36,18 +36,18 @@ Period: 2026-12-16 do 2026-12-22
 
 | URL | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| https://cvecaraindjija.rs/ | 31 | 374 | 4.0 |
-| https://cvecaraindjija.rs/proizvodi | 5 | 122 | 8.0 |
-| https://cvecaraindjija.rs/dostava | 1 | 28 | 8.0 |
-| https://cvecaraindjija.rs/kako-do-nas | 1 | 14 | 10.7 |
-| https://cvecaraindjija.rs/kategorije | 1 | 6 | 8.8 |
-| https://cvecaraindjija.rs/kategorije/cvetne-kutije | 1 | 19 | 15.7 |
+| https://cvecaraindjija.rs/ | 32 | 372 | 4.1 |
+| https://cvecaraindjija.rs/proizvodi | 5 | 121 | 7.9 |
+| https://cvecaraindjija.rs/dostava | 1 | 27 | 8.0 |
+| https://cvecaraindjija.rs/kako-do-nas | 1 | 15 | 10.7 |
+| https://cvecaraindjija.rs/kategorije | 1 | 10 | 7.9 |
 | https://cvecaraindjija.rs/faq | 0 | 2 | 8.5 |
-| https://cvecaraindjija.rs/kategorije/buketi | 0 | 18 | 13.4 |
+| https://cvecaraindjija.rs/kategorije/buketi | 0 | 19 | 12.9 |
 | https://cvecaraindjija.rs/kategorije/cvece-za-godisnjicu | 0 | 2 | 26.5 |
 | https://cvecaraindjija.rs/kategorije/cvece-za-rodjendan | 0 | 9 | 19.2 |
 | https://cvecaraindjija.rs/kategorije/cvece-za-slavu | 0 | 5 | 25.2 |
 | https://cvecaraindjija.rs/kategorije/cvece-za-vencanje | 0 | 4 | 32.2 |
+| https://cvecaraindjija.rs/kategorije/cvetne-kutije | 0 | 16 | 17.2 |
 | https://cvecaraindjija.rs/kategorije/korpe-sa-cvecem | 0 | 5 | 20.6 |
 | https://cvecaraindjija.rs/kategorije/pokloni-uz-cvece | 0 | 6 | 37.7 |
 | https://cvecaraindjija.rs/kategorije/poslovni-pokloni | 0 | 1 | 4.0 |
@@ -56,17 +56,17 @@ Period: 2026-12-16 do 2026-12-22
 
 | Upit | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| cvecara indjija | 9 | 79 | 2.9 |
-| cvecara indjija radno vreme | 1 | 16 | 3.3 |
+| cvecara indjija | 9 | 77 | 2.9 |
 | cvecara palcica indjija | 1 | 1 | 8.0 |
-| cvecare indjija | 1 | 22 | 2.5 |
-| cvećara inđija | 1 | 4 | 2.0 |
+| cvecare indjija | 1 | 21 | 2.5 |
+| cvećara inđija | 1 | 3 | 2.0 |
 | buket | 0 | 1 | 26.0 |
 | buketi | 0 | 1 | 37.0 |
 | cveca | 0 | 1 | 32.0 |
 | cvecara | 0 | 6 | 2.7 |
+| cvecara indjija radno vreme | 0 | 16 | 3.6 |
 | cvecara lotos | 0 | 8 | 10.0 |
-| cvecara ruma | 0 | 2 | 16.0 |
+| cvecara ruma | 0 | 1 | 23.0 |
 | cvecara u blizini | 0 | 1 | 2.0 |
 | cvece i baloni | 0 | 1 | 11.0 |
 | cvecera | 0 | 1 | 2.0 |
@@ -92,15 +92,15 @@ Period: 2026-12-16 do 2026-12-22
 
 | Segment | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| MOBILE | 33 | 529 | 5.5 |
-| DESKTOP | 5 | 60 | 12.3 |
-| TABLET | 0 | 8 | 10.2 |
+| MOBILE | 33 | 527 | 5.5 |
+| DESKTOP | 4 | 54 | 13.0 |
+| TABLET | 1 | 9 | 9.3 |
 
 ## Zemlje
 
 | Segment | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| srb | 33 | 550 | 6.0 |
+| srb | 33 | 544 | 6.0 |
 | deu | 2 | 6 | 2.0 |
 | che | 1 | 5 | 2.2 |
 | dnk | 1 | 1 | 20.0 |
@@ -117,7 +117,7 @@ Period: 2026-12-16 do 2026-12-22
 
 | Tip | Klikovi | Prikazi |
 |---|---:|---:|
-| PRODUCT_SNIPPETS | 0 | 46 |
+| PRODUCT_SNIPPETS | 0 | 48 |
 
 ## Google indeks (URL Inspection API)
 
@@ -144,11 +144,10 @@ Period: 2026-12-16 do 2026-12-22
 
 ## SEO mogućnosti (heuristika, nije prognoza)
 
-- P1 — https://cvecaraindjija.rs/ \| pozicija 4.0, prikazi 374: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecaraindjija.rs/proizvodi \| pozicija 8.0, prikazi 122: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecaraindjija.rs/kontakt \| pozicija 9.6, prikazi 54: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecaraindjija.rs/dostava \| pozicija 8.0, prikazi 28: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P2 — https://cvecaraindjija.rs/o-nama \| pozicija 13.4, prikazi 22: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecaraindjija.rs/ \| pozicija 4.1, prikazi 372: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecaraindjija.rs/proizvodi \| pozicija 7.9, prikazi 121: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecaraindjija.rs/kontakt \| pozicija 9.9, prikazi 51: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecaraindjija.rs/dostava \| pozicija 8.0, prikazi 27: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 
 ## Upozorenja
 
