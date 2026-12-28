@@ -1,6 +1,6 @@
 # Nedeljni SEO audit — Cvećara Inđija — Lotos
 
-Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-21
+Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-28
 
 ## Obuhvat
 
@@ -77,8 +77,8 @@ Domen: https://cvecaraindjija.rs  |  Datum: 2026-12-21
 
 ## Predlog ručnih SEO zadataka
 
+- **P1** — https://cvecaraindjija.rs/: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/dostava: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- **P1** — https://cvecaraindjija.rs/kategorije/ruze: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/kontakt: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/proizvodi: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
 - **P1** — https://cvecaraindjija.rs/kategorije/buketi: wrong_delivery_city
