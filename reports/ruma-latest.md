@@ -1,34 +1,34 @@
 # SEO izveštaj — Cvećara Lotos Ruma
 
-Generisano: 2026-12-31T15:33:59+01:00  |  Domen: https://cvecararuma.rs
+Generisano: 2027-01-01T15:58:15+01:00  |  Domen: https://cvecararuma.rs
 
 ## Google Search Console — Web pretraga
-Period: 2026-12-01 do 2026-12-28 (finalizovani podaci)
+Period: 2026-12-02 do 2026-12-29 (finalizovani podaci)
 
 | Pokazatelj | Tekući period | Prethodni period |
 |---|---:|---:|
-| Klikovi | 86 | 92 |
-| Prikazi | 2711 | 3229 |
-| CTR | 3.2% | 2.8% |
+| Klikovi | 77 | 99 |
+| Prikazi | 2684 | 3251 |
+| CTR | 2.9% | 3.0% |
 | Prosečna pozicija | 6.5 | 6.1 |
 
 ## Nedeljno poređenje — 7 + 7 dana
 
-Period: 2026-12-22 do 2026-12-28
+Period: 2026-12-23 do 2026-12-29
 
 | Pokazatelj | Poslednjih 7 dana | Prethodnih 7 dana |
 |---|---:|---:|
-| Klikovi | 22 | 22 |
-| Prikazi | 710 | 646 |
-| Pozicija | 6.3 | 6.3 |
+| Klikovi | 20 | 24 |
+| Prikazi | 667 | 689 |
+| Pozicija | 6.3 | 6.4 |
 
 ## Ključne reči
 
 | Upit | Klikovi | Prikazi | CTR | Pozicija | Prethodna pozicija |
 |---|---:|---:|---:|---:|---:|
-| cvecara ruma | 13 | 314 | 4.1% | 2.0 | 2.5 |
-| cvećara ruma | 2 | 24 | 8.3% | 2.2 | 1.6 |
-| cvecare ruma | 3 | 66 | 4.5% | 2.4 | 2.0 |
+| cvecara ruma | 11 | 317 | 3.5% | 2.0 | 2.5 |
+| cvećara ruma | 2 | 25 | 8.0% | 2.1 | 1.6 |
+| cvecare ruma | 1 | 63 | 1.6% | 2.4 | 2.0 |
 | cvecara lotos ruma | N/D | N/D | N/D | N/D | 1.0 |
 | dostava cveca ruma | N/D | N/D | N/D | N/D | N/D |
 
@@ -36,80 +36,80 @@ Period: 2026-12-22 do 2026-12-28
 
 | URL | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| https://cvecararuma.rs/ | 49 | 823 | 4.7 |
-| https://cvecararuma.rs/cvecara-stara-pazova | 6 | 122 | 8.5 |
-| https://cvecararuma.rs/cvecara-nova-pazova | 4 | 193 | 7.7 |
-| https://cvecararuma.rs/cvecara-sabac | 3 | 364 | 8.4 |
-| https://cvecararuma.rs/cvecara-sremska-mitrovica | 3 | 97 | 8.9 |
-| https://cvecararuma.rs/proizvodi | 3 | 91 | 5.9 |
-| https://cvecararuma.rs/cvecara-indjija | 2 | 131 | 8.6 |
-| https://cvecararuma.rs/dostava-cveca-u-sremu | 2 | 97 | 8.2 |
-| https://cvecararuma.rs/kategorije | 2 | 43 | 12.8 |
-| https://cvecararuma.rs/kategorije/buketi | 2 | 71 | 15.0 |
-| http://cvecararuma.rs/ | 1 | 463 | 1.9 |
-| https://cvecararuma.rs/cvecara-beograd | 1 | 56 | 13.9 |
-| https://cvecararuma.rs/cvecara-irig | 1 | 35 | 4.8 |
+| https://cvecararuma.rs/ | 41 | 827 | 4.7 |
+| https://cvecararuma.rs/cvecara-stara-pazova | 6 | 118 | 8.3 |
+| https://cvecararuma.rs/cvecara-nova-pazova | 3 | 185 | 7.9 |
+| https://cvecararuma.rs/cvecara-sabac | 3 | 362 | 8.4 |
+| https://cvecararuma.rs/cvecara-sremska-mitrovica | 3 | 91 | 9.1 |
+| https://cvecararuma.rs/proizvodi | 3 | 95 | 4.8 |
+| https://cvecararuma.rs/cvecara-indjija | 2 | 130 | 8.5 |
+| https://cvecararuma.rs/dostava-cveca-u-sremu | 2 | 99 | 8.1 |
+| https://cvecararuma.rs/kategorije | 2 | 40 | 10.4 |
+| https://cvecararuma.rs/kategorije/buketi | 2 | 73 | 14.8 |
+| http://cvecararuma.rs/ | 1 | 459 | 2.2 |
+| https://cvecararuma.rs/cvecara-beograd | 1 | 53 | 12.8 |
+| https://cvecararuma.rs/cvecara-irig | 1 | 35 | 4.9 |
 | https://cvecararuma.rs/cvecara-novi-sad | 1 | 9 | 21.8 |
-| https://cvecararuma.rs/cvecara-ruma | 1 | 148 | 4.7 |
+| https://cvecararuma.rs/cvecara-ruma | 1 | 147 | 4.6 |
 
 ## Dodatni upiti iz Search Console (uzorak do 250)
 
 | Upit | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| cvecara ruma | 13 | 314 | 2.0 |
-| cvecare ruma | 3 | 66 | 2.4 |
-| cvećara ruma | 2 | 24 | 2.2 |
-| cvecara lotos | 1 | 36 | 7.1 |
-| cvecara nova pazova | 1 | 84 | 8.1 |
-| cvecara stara pazova | 1 | 28 | 10.2 |
-| cvecare sabac | 1 | 61 | 8.9 |
+| cvecara ruma | 11 | 317 | 2.0 |
+| cvećara ruma | 2 | 25 | 2.1 |
+| cvecara nova pazova | 1 | 83 | 8.3 |
+| cvecara stara pazova | 1 | 25 | 10.2 |
+| cvecare ruma | 1 | 63 | 2.4 |
+| cvecare sabac | 1 | 60 | 9.0 |
 | cvecare stara pazova | 1 | 6 | 9.7 |
-| cvećara lotos | 1 | 7 | 4.0 |
+| cvećara lotos | 1 | 6 | 4.8 |
 | dostava | 1 | 1 | 1.0 |
 | moze | 1 | 3 | 1.0 |
-| ruma cvecara | 1 | 6 | 2.0 |
+| ruma cvecara | 1 | 7 | 2.0 |
 | букет | 1 | 28 | 14.5 |
 | 30e | 0 | 1 | 1.0 |
-| balon buketi | 0 | 1 | 33.0 |
 | baloni ruma | 0 | 4 | 8.5 |
-| buket | 0 | 1 | 5.0 |
-| buket za 18 rodjendan | 0 | 1 | 1.0 |
+| buket | 0 | 2 | 4.0 |
 | buket za mamu | 0 | 4 | 3.0 |
 | buketi za rođendan | 0 | 1 | 5.0 |
-| cena | 0 | 1 | 4.0 |
 | cene | 0 | 4 | 2.0 |
 | cvecara | 0 | 17 | 8.9 |
 | cvecara beograd | 0 | 1 | 2.0 |
 | cvecara beska | 0 | 1 | 8.0 |
+| cvecara bezanijska kosa | 0 | 1 | 47.0 |
+| cvecara dahlia | 0 | 1 | 3.0 |
+| cvecara indjija | 0 | 31 | 10.3 |
+| cvecara lotos | 0 | 33 | 7.5 |
 
 ## Google Image Search
 
-- Klikovi: 12
-- Prikazi: 970
-- Prosečna pozicija: 28.2
+- Klikovi: 14
+- Prikazi: 974
+- Prosečna pozicija: 28.0
 
 ## Uređaji
 
 | Segment | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| MOBILE | 78 | 2483 | 6.2 |
-| DESKTOP | 8 | 222 | 10.2 |
-| TABLET | 0 | 6 | 7.2 |
+| MOBILE | 70 | 2467 | 6.2 |
+| DESKTOP | 7 | 209 | 10.2 |
+| TABLET | 0 | 8 | 7.5 |
 
 ## Zemlje
 
 | Segment | Klikovi | Prikazi | Pozicija |
 |---|---:|---:|---:|
-| srb | 74 | 2488 | 6.1 |
-| aut | 2 | 26 | 6.5 |
-| bih | 2 | 31 | 6.3 |
-| hrv | 2 | 25 | 5.2 |
+| srb | 66 | 2473 | 6.2 |
+| aut | 2 | 27 | 6.5 |
+| bih | 2 | 30 | 6.2 |
+| hrv | 2 | 24 | 5.3 |
 | usa | 2 | 10 | 6.7 |
-| are | 1 | 5 | 1.4 |
 | chl | 1 | 2 | 34.0 |
 | cyp | 1 | 1 | 2.0 |
-| nld | 1 | 6 | 7.0 |
-| arg | 0 | 5 | 43.4 |
+| nld | 1 | 5 | 7.2 |
+| are | 0 | 2 | 2.0 |
+| arg | 0 | 4 | 41.2 |
 | aus | 0 | 2 | 3.5 |
 | bgd | 0 | 1 | 16.0 |
 
@@ -117,7 +117,7 @@ Period: 2026-12-22 do 2026-12-28
 
 | Tip | Klikovi | Prikazi |
 |---|---:|---:|
-| PRODUCT_SNIPPETS | 1 | 113 |
+| PRODUCT_SNIPPETS | 2 | 105 |
 
 ## Google indeks (URL Inspection API)
 
@@ -141,21 +141,21 @@ Period: 2026-12-22 do 2026-12-28
 
 ## SEO mogućnosti (heuristika, nije prognoza)
 
-- P1 — https://cvecararuma.rs/ \| pozicija 4.7, prikazi 823: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — http://cvecararuma.rs/ \| pozicija 1.9, prikazi 463: Visoka pozicija uz nizak CTR: proveriti stvarni SERP, naslov i snippet
-- P1 — https://cvecararuma.rs/cvecara-sabac \| pozicija 8.4, prikazi 364: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/cvecara-nova-pazova \| pozicija 7.7, prikazi 193: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/cvecara-ruma \| pozicija 4.7, prikazi 148: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/cvecara-indjija \| pozicija 8.6, prikazi 131: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/cvecara-stara-pazova \| pozicija 8.5, prikazi 122: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — cvecara sabac \| pozicija 8.5, prikazi 100: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/cvecara-sremska-mitrovica \| pozicija 8.9, prikazi 97: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/dostava-cveca-u-sremu \| pozicija 8.2, prikazi 97: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/proizvodi \| pozicija 5.9, prikazi 91: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — cvecara nova pazova \| pozicija 8.1, prikazi 84: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — cvecare sabac \| pozicija 8.9, prikazi 61: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/kako-do-nas \| pozicija 8.4, prikazi 54: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
-- P1 — https://cvecararuma.rs/o-nama \| pozicija 9.8, prikazi 51: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/ \| pozicija 4.7, prikazi 827: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — http://cvecararuma.rs/ \| pozicija 2.2, prikazi 459: Visoka pozicija uz nizak CTR: proveriti stvarni SERP, naslov i snippet
+- P1 — https://cvecararuma.rs/cvecara-sabac \| pozicija 8.4, prikazi 362: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — cvecara ruma \| pozicija 2.0, prikazi 317: Visoka pozicija uz nizak CTR: proveriti stvarni SERP, naslov i snippet
+- P1 — https://cvecararuma.rs/cvecara-nova-pazova \| pozicija 7.9, prikazi 185: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/cvecara-ruma \| pozicija 4.6, prikazi 147: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/cvecara-indjija \| pozicija 8.5, prikazi 130: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/cvecara-stara-pazova \| pozicija 8.3, prikazi 118: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/dostava-cveca-u-sremu \| pozicija 8.1, prikazi 99: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/proizvodi \| pozicija 4.8, prikazi 95: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — cvecara sabac \| pozicija 8.5, prikazi 95: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/cvecara-sremska-mitrovica \| pozicija 9.1, prikazi 91: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — https://cvecararuma.rs/dostava \| pozicija 9.6, prikazi 83: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — cvecara nova pazova \| pozicija 8.3, prikazi 83: Pozicija 4–15: proveriti nameru pretrage, sadržaj i interne linkove
+- P1 — cvecare ruma \| pozicija 2.4, prikazi 63: Visoka pozicija uz nizak CTR: proveriti stvarni SERP, naslov i snippet
 
 ## Upozorenja
 
